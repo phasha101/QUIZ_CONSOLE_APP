@@ -32,10 +32,12 @@ public class QuestionService {
             i++;
         }
 
-        System.out.println("Done!");
+        System.out.println("\n###############################################\n$$$$$$$$$$$$$$$$$$$FINISHED!$$$$$$$$$$$$$$$$$$$\nhere are you answers");
 
+        int count = 1;
         for (String s: selection){
-            System.out.println(s);
+            System.out.println("No."+count +": "+ s);
+            count++;
         }
     }
 
@@ -47,6 +49,14 @@ public class QuestionService {
                 score++;
             }
         }
+        System.out.println("Total is: " + questions.length);
         System.out.println("your score is: "+score);
+        
+        if (score > (questions.length / 2)){
+            System.out.println("Your Passed !!!!");
+        }
+        else{
+            System.out.println("Better luck next time");
+        }
     }
 }
