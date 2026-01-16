@@ -52,11 +52,7 @@ public class QuestionService {
         System.out.println("Total is: " + questions.length);
         System.out.println("your score is: "+score);
         
-        if (score > (questions.length / 2)){
-            System.out.println("Your Passed !!!!");
-        }
-        else{
-            System.out.println("Better luck next time");
-        }
+
+        System.out.println((score > questions.length / 2) ? "Your Passed !!!!" :  "Better luck next time");
     }
 }
